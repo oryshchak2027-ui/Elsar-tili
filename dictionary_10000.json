@@ -472,8 +472,8 @@
     "ru": "ночь",
     "elsar": "тун",
     "elsar_stress": "ту́н",
-    "category": "существительное",
-    "note": "base"
+    "category": "время суток",
+    "note": "added: day cycle"
   },
   {
     "ru": "тьма",
@@ -1751,24 +1751,24 @@
   },
   {
     "ru": "утро",
-    "elsar": "увим",
-    "elsar_stress": "у́вим",
-    "category": "существительное",
-    "note": "generated"
+    "elsar": "танай",
+    "elsar_stress": "та́най",
+    "category": "время суток",
+    "note": "added: day cycle"
   },
   {
     "ru": "день",
-    "elsar": "эмоша",
-    "elsar_stress": "э́моша",
-    "category": "существительное",
-    "note": "generated"
+    "elsar": "кунай",
+    "elsar_stress": "ку́най",
+    "category": "время суток",
+    "note": "added: day cycle"
   },
   {
     "ru": "вечер",
-    "elsar": "эйро",
-    "elsar_stress": "э́йро",
-    "category": "существительное",
-    "note": "generated"
+    "elsar": "эйлин",
+    "elsar_stress": "э́йлин",
+    "category": "время суток",
+    "note": "added: day cycle"
   },
   {
     "ru": "час",
@@ -3193,10 +3193,10 @@
   },
   {
     "ru": "звать",
-    "elsar": "мима",
-    "elsar_stress": "ми́ма",
+    "elsar": "чакла",
+    "elsar_stress": "ча́кла",
     "category": "глагол",
-    "note": "generated"
+    "note": "added by request"
   },
   {
     "ru": "помнить",
@@ -4938,15 +4938,15 @@
     "ru": "в ночь",
     "elsar": "тун ич",
     "elsar_stress": "ту́н и́ч",
-    "category": "фраза",
-    "note": "postposition"
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "на ночь",
     "elsar": "тун уст",
     "elsar_stress": "ту́н у́ст",
-    "category": "фраза",
-    "note": "postposition"
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "из ночь",
@@ -24473,17 +24473,17 @@
   },
   {
     "ru": "в утро",
-    "elsar": "увим ич",
-    "elsar_stress": "у́вим и́ч",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "танай ич",
+    "elsar_stress": "та́най и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "на утро",
-    "elsar": "увим уст",
-    "elsar_stress": "у́вим у́ст",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "танай уст",
+    "elsar_stress": "та́най у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "из утро",
@@ -24564,17 +24564,17 @@
   },
   {
     "ru": "в день",
-    "elsar": "эмоша ич",
-    "elsar_stress": "э́моша и́ч",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "кунай ич",
+    "elsar_stress": "ку́най и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "на день",
-    "elsar": "эмоша уст",
-    "elsar_stress": "э́моша у́ст",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "кунай уст",
+    "elsar_stress": "ку́най у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "из день",
@@ -24683,17 +24683,17 @@
   },
   {
     "ru": "в вечер",
-    "elsar": "эйро ич",
-    "elsar_stress": "э́йро и́ч",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "эйлин ич",
+    "elsar_stress": "э́йлин и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "на вечер",
-    "elsar": "эйро уст",
-    "elsar_stress": "э́йро у́ст",
-    "category": "фраза",
-    "note": "postposition"
+    "elsar": "эйлин уст",
+    "elsar_stress": "э́йлин у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
   },
   {
     "ru": "из вечер",
@@ -69998,5 +69998,432 @@
     "elsar_stress": "те́мир то́у",
     "category": "словосочетание",
     "note": "compound"
+  },
+  {
+    "ru": "зовут",
+    "elsar": "чаклайлар",
+    "elsar_stress": "ча́клайлар",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зовёт",
+    "elsar": "чаклай",
+    "elsar_stress": "ча́клай",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зовет",
+    "elsar": "чаклай",
+    "elsar_stress": "ча́клай",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зов",
+    "elsar": "чак",
+    "elsar_stress": "ча́к",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "кот",
+    "elsar": "мияв",
+    "elsar_stress": "ми́яв",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "кошка",
+    "elsar": "мийала",
+    "elsar_stress": "ми́йала",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "собака",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "пёс",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "пес",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "псина",
+    "elsar": "саванак",
+    "elsar_stress": "са́ванак",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "понедельник",
+    "elsar": "айлун",
+    "elsar_stress": "а́йлун",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "вторник",
+    "elsar": "сенай",
+    "elsar_stress": "се́най",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "среда",
+    "elsar": "талай",
+    "elsar_stress": "та́лай",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "четверг",
+    "elsar": "мелун",
+    "elsar_stress": "ме́лун",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "пятница",
+    "elsar": "сайра",
+    "elsar_stress": "са́йра",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "суббота",
+    "elsar": "нойла",
+    "elsar_stress": "но́йла",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "воскресенье",
+    "elsar": "алума",
+    "elsar_stress": "а́лума",
+    "category": "день недели",
+    "note": "added: days of week"
+  },
+  {
+    "ru": "весна",
+    "elsar": "элина",
+    "elsar_stress": "э́лина",
+    "category": "время года",
+    "note": "added: seasons"
+  },
+  {
+    "ru": "лето",
+    "elsar": "салима",
+    "elsar_stress": "са́лима",
+    "category": "время года",
+    "note": "added: seasons"
+  },
+  {
+    "ru": "осень",
+    "elsar": "сарэй",
+    "elsar_stress": "са́рэй",
+    "category": "время года",
+    "note": "added: seasons"
+  },
+  {
+    "ru": "зима",
+    "elsar": "музана",
+    "elsar_stress": "му́зана",
+    "category": "время года",
+    "note": "added: seasons"
+  },
+  {
+    "ru": "сутки",
+    "elsar": "кунтай",
+    "elsar_stress": "ку́нтай",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "полдень",
+    "elsar": "кунаяр",
+    "elsar_stress": "куна́яр",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "полночь",
+    "elsar": "тунар",
+    "elsar_stress": "туна́р",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "рассвет",
+    "elsar": "сайтан",
+    "elsar_stress": "са́йтан",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "закат",
+    "elsar": "саймур",
+    "elsar_stress": "са́ймур",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "сумерки",
+    "elsar": "эйлама",
+    "elsar_stress": "э́йлама",
+    "category": "время суток",
+    "note": "added: day cycle"
+  },
+  {
+    "ru": "в понедельник",
+    "elsar": "айлун ич",
+    "elsar_stress": "а́йлун и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на понедельник",
+    "elsar": "айлун уст",
+    "elsar_stress": "а́йлун у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в вторник",
+    "elsar": "сенай ич",
+    "elsar_stress": "се́най и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на вторник",
+    "elsar": "сенай уст",
+    "elsar_stress": "се́най у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в среда",
+    "elsar": "талай ич",
+    "elsar_stress": "та́лай и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на среда",
+    "elsar": "талай уст",
+    "elsar_stress": "та́лай у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в четверг",
+    "elsar": "мелун ич",
+    "elsar_stress": "ме́лун и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на четверг",
+    "elsar": "мелун уст",
+    "elsar_stress": "ме́лун у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в пятница",
+    "elsar": "сайра ич",
+    "elsar_stress": "са́йра и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на пятница",
+    "elsar": "сайра уст",
+    "elsar_stress": "са́йра у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в суббота",
+    "elsar": "нойла ич",
+    "elsar_stress": "но́йла и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на суббота",
+    "elsar": "нойла уст",
+    "elsar_stress": "но́йла у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в воскресенье",
+    "elsar": "алума ич",
+    "elsar_stress": "а́лума и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на воскресенье",
+    "elsar": "алума уст",
+    "elsar_stress": "а́лума у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в весна",
+    "elsar": "элина ич",
+    "elsar_stress": "э́лина и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на весна",
+    "elsar": "элина уст",
+    "elsar_stress": "э́лина у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в лето",
+    "elsar": "салима ич",
+    "elsar_stress": "са́лима и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на лето",
+    "elsar": "салима уст",
+    "elsar_stress": "са́лима у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в осень",
+    "elsar": "сарэй ич",
+    "elsar_stress": "са́рэй и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на осень",
+    "elsar": "сарэй уст",
+    "elsar_stress": "са́рэй у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в зима",
+    "elsar": "музана ич",
+    "elsar_stress": "му́зана и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на зима",
+    "elsar": "музана уст",
+    "elsar_stress": "му́зана у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в сутки",
+    "elsar": "кунтай ич",
+    "elsar_stress": "ку́нтай и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на сутки",
+    "elsar": "кунтай уст",
+    "elsar_stress": "ку́нтай у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в полдень",
+    "elsar": "кунаяр ич",
+    "elsar_stress": "куна́яр и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на полдень",
+    "elsar": "кунаяр уст",
+    "elsar_stress": "куна́яр у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в полночь",
+    "elsar": "тунар ич",
+    "elsar_stress": "туна́р и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на полночь",
+    "elsar": "тунар уст",
+    "elsar_stress": "туна́р у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в рассвет",
+    "elsar": "сайтан ич",
+    "elsar_stress": "са́йтан и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на рассвет",
+    "elsar": "сайтан уст",
+    "elsar_stress": "са́йтан у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в закат",
+    "elsar": "саймур ич",
+    "elsar_stress": "са́ймур и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на закат",
+    "elsar": "саймур уст",
+    "elsar_stress": "са́ймур у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "в сумерки",
+    "elsar": "эйлама ич",
+    "elsar_stress": "э́йлама и́ч",
+    "category": "фраза времени",
+    "note": "added time phrase"
+  },
+  {
+    "ru": "на сумерки",
+    "elsar": "эйлама уст",
+    "elsar_stress": "э́йлама у́ст",
+    "category": "фраза времени",
+    "note": "added time phrase"
   }
 ]
