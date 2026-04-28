@@ -3193,10 +3193,10 @@
   },
   {
     "ru": "звать",
-    "elsar": "мима",
-    "elsar_stress": "ми́ма",
+    "elsar": "чакла",
+    "elsar_stress": "ча́кла",
     "category": "глагол",
-    "note": "generated"
+    "note": "added by request"
   },
   {
     "ru": "помнить",
@@ -69998,5 +69998,75 @@
     "elsar_stress": "те́мир то́у",
     "category": "словосочетание",
     "note": "compound"
+  },
+  {
+    "ru": "зовут",
+    "elsar": "чаклайлар",
+    "elsar_stress": "ча́клайлар",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зовёт",
+    "elsar": "чаклай",
+    "elsar_stress": "ча́клай",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зовет",
+    "elsar": "чаклай",
+    "elsar_stress": "ча́клай",
+    "category": "глагол",
+    "note": "added by request"
+  },
+  {
+    "ru": "зов",
+    "elsar": "чак",
+    "elsar_stress": "ча́к",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "кот",
+    "elsar": "мияв",
+    "elsar_stress": "ми́яв",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "кошка",
+    "elsar": "мийала",
+    "elsar_stress": "ми́йала",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "собака",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "пёс",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "пес",
+    "elsar": "саван",
+    "elsar_stress": "са́ван",
+    "category": "существительное",
+    "note": "added by request"
+  },
+  {
+    "ru": "псина",
+    "elsar": "саванак",
+    "elsar_stress": "са́ванак",
+    "category": "существительное",
+    "note": "added by request"
   }
 ]
