@@ -1,0 +1,81 @@
+
+:root {
+  --bg:#0b0d13;
+  --card:#151a25;
+  --card2:#111620;
+  --text:#f2f4fa;
+  --muted:#a7afc1;
+  --accent:#e3a64c;
+  --line:#2a3245;
+}
+* { box-sizing: border-box; }
+body {
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(circle at top, #1d2330, var(--bg) 42%);
+  color:var(--text);
+}
+.wrap { max-width:1160px; margin:auto; padding:0 18px; }
+header {
+  padding:28px 0 22px;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(135deg, rgba(227,166,76,.12), rgba(255,255,255,0));
+}
+h1 { margin:0 0 8px; font-size:30px; }
+h2 { margin:0 0 12px; font-size:19px; }
+p, li { color:var(--muted); }
+main { padding-top:18px; display:grid; gap:16px; }
+.panel {
+  background:linear-gradient(180deg, var(--card), var(--card2));
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:16px;
+  box-shadow:0 20px 35px rgba(0,0,0,.25);
+}
+.controls {
+  display:grid;
+  grid-template-columns: 1.5fr 1fr auto auto;
+  gap:12px;
+  align-items:end;
+}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+label { color:var(--muted); font-size:14px; display:grid; gap:6px; }
+.check { display:flex; gap:8px; align-items:center; padding-bottom:10px; }
+select, input, textarea {
+  width:100%;
+  border:1px solid var(--line);
+  background:#090c12;
+  color:var(--text);
+  border-radius:14px;
+  padding:12px;
+  outline:none;
+  font-size:16px;
+}
+textarea {
+  min-height:360px;
+  resize:vertical;
+  line-height:1.55;
+}
+button {
+  border:0;
+  border-radius:14px;
+  padding:13px 15px;
+  font-weight:800;
+  cursor:pointer;
+  background:var(--accent);
+  color:#19110a;
+}
+button.secondary, button.copy {
+  background:#2a3347;
+  color:var(--text);
+}
+.copy { margin-top:12px; }
+.tableWrap { max-height:360px; overflow:auto; margin-top:12px; border:1px solid var(--line); border-radius:14px; }
+table { width:100%; border-collapse:collapse; }
+th, td { padding:10px; border-bottom:1px solid var(--line); text-align:left; }
+th { color:#ffd896; background:#111620; position:sticky; top:0; }
+footer { color:var(--muted); padding:28px 0; }
+@media (max-width:860px) {
+  .controls, .grid { grid-template-columns:1fr; }
+  textarea { min-height:260px; }
+}

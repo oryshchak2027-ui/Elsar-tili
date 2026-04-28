@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Элсар тили — онлайн переводчик</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Элсар тили — онлайн переводчик</h1>
+    <p>Русский ↔ Элсар тили. Словарь 10 000 записей + грамматические правила для песен, куплетов и фраз.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel controls">
+    <label>Направление
+      <select id="direction">
+        <option value="ru-elsar">Русский → Элсар тили</option>
+        <option value="elsar-ru">Элсар тили → Русский</option>
+      </select>
+    </label>
+    <label class="check">
+      <input type="checkbox" id="stressMode">
+      выводить Элсар с ударениями
+    </label>
+    <button id="translate">Перевести</button>
+    <button id="example" class="secondary">Пример песни</button>
+  </section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2>Текст</h2>
+      <textarea id="input" placeholder="Вставь текст песни или фразу..."></textarea>
+    </div>
+    <div class="panel">
+      <h2>Перевод</h2>
+      <textarea id="output" placeholder="Здесь будет перевод..."></textarea>
+      <button id="copy" class="copy">Скопировать</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Поиск по словарю</h2>
+    <input id="search" placeholder="Например: пепел, алун, сердце, эрен...">
+    <div class="tableWrap">
+      <table>
+        <thead>
+          <tr><th>Русский</th><th>Элсар</th><th>Ударение</th><th>Тип</th></tr>
+        </thead>
+        <tbody id="dictBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel rules">
+    <h2>Какая грамматика встроена</h2>
+    <ul>
+      <li>Сохраняет теги песен: [Verse], [Chorus], [Bridge], [Куплет].</li>
+      <li>Меняет русские предлоги на порядок Элсар: «в огне» → «алун ич», «на земле» → «тала уст».</li>
+      <li>Понимает отрицание: «не сломаюсь» → «нэ сынмам».</li>
+      <li>Обрабатывает формы слов: падежи, множественное число, простые формы глаголов.</li>
+      <li>Сохраняет строки для Suno, чтобы текст можно было сразу вставлять в поле Text.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Элсар тили — вымышленный мелодичный тюркский фэнтези-язык.</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
